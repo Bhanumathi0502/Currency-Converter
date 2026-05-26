@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Currency Converter</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Currency Converter</h1>
+
+<input type="number"
+id="amount"
+placeholder="Enter INR Amount">
+
+<br><br>
+
+<select id="currency">
+
+<option value="USD">USA - Dollar</option>
+
+<option value="EUR">Europe - Euro</option>
+
+<option value="GBP">UK - Pound</option>
+
+<option value="JPY">Japan - Yen</option>
+
+<option value="AUD">Australia - Dollar</option>
+
+<option value="CAD">Canada - Dollar</option>
+
+<option value="SGD">Singapore - Dollar</option>
+
+<option value="AED">UAE - Dirham</option>
+
+<option value="SAR">Saudi Riyal</option>
+
+<option value="CNY">China - Yuan</option>
+
+</select>
+
+<br><br>
+
+<button onclick="convertCurrency()">
+Convert
+</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
